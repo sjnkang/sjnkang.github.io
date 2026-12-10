@@ -1,104 +1,76 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="utf-8">
-    <title>Seo-Jin Kang</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="index.css" type="text/css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seo-Jin Kang</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Yuji+Syuku&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-<div id="tlayout">
-    <!-- Top Navigation Bar -->
-    <header id="top-nav-wrapper">
-        <nav id="layout-menu" aria-label="Main Navigation">
-            <div class="nav-brand">
-                <a href="index.html">Seo-Jin Kang</a>
-            </div>
-            <div class="nav-links">
-                <div class="menu-item"><a href="index.html">Main</a></div>
-                <div class="menu-item"><a href="#research">Research</a></div>
-                <div class="menu-item"><a href="#experience">Experience</a></div>
-                <div class="menu-item"><a href="#education">Education</a></div>
-                <div class="menu-item"><a href="#publications">Publications</a></div>
-                <span class="nav-divider" aria-hidden="true"></span>
-            </div>
-        </nav>
-    </header>
+  <header class="topbar">
+    <nav class="nav" aria-label="Main Navigation">
+      <a class="brand" href="#about">Seo-Jin Kang</a>
+      <div class="nav-links">
+        <a href="#about">Main</a>
+        <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
+        <a href="#publications">Publications</a>
+      </div>
+    </nav>
+  </header>
 
-    <!-- Main Content Area -->
-    <main id="layout-content">
-        <div id="toptitle">
-            <h1>Seo-Jin Kang</h1>
+  <main class="container">
+    <!-- Profile / Hero Section -->
+    <section id="about" class="hero">
+      <div class="hero-side">
+        <img class="avatar" src="sjkang.png" alt="Seo-Jin Kang" onerror="this.classList.add('avatar-missing')">
+      </div>
+      <div class="hero-text">
+        <h1>Seo-Jin Kang <span class="native">(<span class="hanja">姜抒瑨</span>)</span></h1>
+        <p class="role">
+          Senior Undergraduate Student in 
+          <a href="https://www.sungkyul.ac.kr/computer/index.do" target="_blank" rel="noopener noreferrer">Department of Computer Engineering</a>, 
+          <a href="https://www.sungkyul.ac.kr/sites/skukr/index.do" target="_blank" rel="noopener noreferrer">Sungkyul University</a>
+        </p>
+        <p>
+          I am an undergraduate student in Computer Engineering at Sungkyul University, preparing to begin my Integrated MS-Ph.D. program in March 2027. 
+        </p>
+        <p>Email: <b>kseojin0205 AT sungkyul.ac.kr</b>.</p>
+        
+        <div class="chips">
+          <span>Process Mining</span><span>Data Mining</span><span>Model Efficiency &amp; Compression</span><span>Edge AI</span>
         </div>
+        
+        <div class="links">
+          <a class="btn" href="mailto:kseojin0205@sungkyul.ac.kr">Email</a>
+        </div>
+      </div>
+    </section>
 
-        <section class="profile-container" aria-label="Profile">
-            <div class="profile-img">
-                <img src="sjkang.png" alt="Seo-Jin Kang">
-            </div>
-            <div class="profile-text">
-                <p class="role-title">Senior Undergraduate Student</p>
-                <p><a href="https://www.sungkyul.ac.kr/computer/index.do" target="_blank" rel="noopener noreferrer">Department of Computer Engineering</a></p>
-                <p><a href="https://www.sungkyul.ac.kr/sites/skukr/index.do" target="_blank" rel="noopener noreferrer">Sungkyul University</a></p>
-                <p><strong>Email:</strong> <a href="mailto:kseojin0205@sungkyul.ac.kr">kseojin0205@sungkyul.ac.kr</a></p>
-            </div>
-        </section>
+    <!-- Education Section -->
+    <section id="education">
+      <h2>Education</h2>
+      <div id="edu-list"></div>
+    </section>
 
-        <section id="research">
-            <h2>Research Interests</h2>
-            <div class="interest-tags">
-                <span class="tag">Process Mining for Manufacturing</span>
-                <span class="tag">Model Efficiency &amp; Compression</span>
-                <span class="tag">Edge AI</span>
-            </div>
-        </section>
+    <!-- Experience Section -->
+    <section id="experience">
+      <h2>Experience</h2>
+      <div id="exp-list"></div>
+    </section>
 
-        <section id="experience">
-            <h2>Experience</h2>
-            <ul class="timeline-list">
-                <li>
-                    <div class="item-header">
-                        <span class="item-title">Research Intern @ UST-KISTI</span>
-                        <span class="item-date">Jun. 2026 – Aug. 2026</span>
-                    </div>
-                    <div class="item-sub">Advisor: Prof. Seongchan Kim</div>
-                </li>
-            </ul>
-        </section>
+    <!-- Publications Section -->
+    <section id="publications">
+      <h2>Publications</h2>
+      <div class="filters" id="pub-filters"></div>
+      <div id="pub-list"></div>
+    </section>
+  </main>
 
-        <section id="education">
-            <h2>Education</h2>
-            <ul class="timeline-list">
-                <li>
-                    <div class="item-header">
-                        <span class="item-title">Incoming<span class="placeholder-note"></span></span>
-                        <span class="item-date">Mar. 2027 – </span>
-                    </div>
-                    <div class="item-sub">Integrated MS-Ph.D. in </div>
-                </li>
-                <li>
-                    <div class="item-header">
-                        <span class="item-title">Sungkyul University</span>
-                        <span class="item-date">Mar. 2023 – Feb. 2027</span>                        
-                    </div>
-                    <div class="item-sub">BE in Computer Engineering</div>
-                </li>
-            </ul>
-        </section> 
+  <footer class="footer">© Seo-Jin Kang · Last updated <span id="updated">Dec 2026</span></footer>
 
-        <section id="publications">
-            <h2>Publications</h2>
-            <ul class="timeline-list">
-                <li></li>
-            </ul>
-        </section>
-
-        <footer id="footer">
-            <div id="footer-text">
-                Last Updated: Dec. 2026
-            </div>
-        </footer>
-    </main>
-</div>
+  <script src="data.js"></script>
+  <script src="main.js"></script>
 </body>
 </html>
